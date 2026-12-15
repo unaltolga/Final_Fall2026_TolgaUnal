@@ -1,0 +1,3 @@
+# Copy this file to db.properties (same folder) and enter your MySQL root password.
+# db.properties is ignored by git, so the password stays on your computer.
+db.password=YOUR_PASSWORD

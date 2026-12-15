@@ -1,0 +1,6 @@
+/bin/
+/.metadata/
+.DS_Store
+
+# Local MySQL password, never commit
+/db.properties
